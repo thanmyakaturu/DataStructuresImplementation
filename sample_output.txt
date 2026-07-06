@@ -1,0 +1,21 @@
+Stack Program Output
+
+10 inserted into stack.
+20 inserted into stack.
+30 inserted into stack.
+Stack Elements: 30 20 10
+20 found in stack.
+30 deleted from stack.
+Stack Elements: 20 10
+
+------------------------------------
+
+Queue Program Output
+
+5 inserted into queue.
+10 inserted into queue.
+15 inserted into queue.
+Queue Elements: 5 10 15
+10 found in queue.
+5 deleted from queue.
+Queue Elements: 10 15
